@@ -1,0 +1,201 @@
+"Date","Hopital","Ville","Statut_Hopital","Specialite","Medecin","Grade","Grade_Num","Anciennete_ans","Acte","Categorie","Mutuelle","TauxRemboursement_pct","Plafond_MAD","NbPatients","DureeMoyenne_min","Tarif_MAD","CoutRevient_MAD","RecetteBrute_MAD","MontantRembourse_MAD","ResteCharge_MAD","Marge_MAD","TauxMarge_pct","Prediction (Rentable)"
+"2024-08-28","Polyclinique Sud","Casablanca","Prive","Radiologie","Dr. Qadiri Hassan","PH",4,15,"Radiographie","Imagerie","Wafa Assurance",65,2000,3,11.3,251.15,178.59,753.45,489.74,263.71,217.68,28.89,"1"
+"2024-08-31","Centre Hospitalier Fes","Fes","Public","Chirurgie","Dr. Benjelloun Said","PH",4,20,"Consultation","Ambulatoire","FAR",90,3000,11,83.5,226.14,201.51,2487.54,2238.79,248.75,270.93,10.89,
+"2024-08-24","Centre Medical Marrakech","Marrakech","Prive","Gynecologie","Dr. Perreira Leila","Assistant",2,2,"Biologie","Laboratoire","Wafa Assurance",65,2000,32,66.5,183.5,49.52,5872,2000,3872,4287.36,73.01,
+"2024-06-03","Clinique Atlas","Casablanca","Prive","Chirurgie","Dr. Ouali Brahim","Associe",3,6,"Radiographie","Imagerie","Aucune",0,0,34,74,375.81,197.14,12777.54,0,12777.54,6074.78,47.54,"1"
+"2024-05-01","CHU Rabat","Rabat","Public","Pediatrie","Dr. Chaoui Nabil","Associe",3,8,"Echographie","Imagerie","RMA",75,2500,15,86.2,541.03,329.59,8115.45,2500,5615.45,3171.6,39.08,
+"2024-06-26","Clinique Al Farabi","Tanger","Prive","Cardiologie","Dr. El Amrani Jawad","Associe",3,6,"Electrocardiogramme","Ambulatoire","CNOPS",80,2000,25,55,373.14,69.16,9328.5,2000,7328.5,7599.5,81.47,"1"
+"2024-06-18","CHU Rabat","Rabat","Public","Urgences","Dr. Ghazi Siham","Assistant",2,3,"Scanner","Imagerie","CNOPS",80,2000,38,67,3034.27,1312.58,115302.26,2000,113302.26,65424.22,56.74,
+"2024-06-09","Centre Hospitalier Fes","Fes","Public","Chirurgie","Dr. Benjelloun Said","PH",4,20,"Echographie","Imagerie","FAR",90,3000,16,49.2,363.57,404.32,5817.12,3000,2817.12,-652,-11.21,
+"2024-05-02","Clinique Al Farabi","Tanger","Prive","Dermatologie","Dr. Filali Sanaa","Assistant",2,2,"Biologie","Laboratoire","RMA",75,2500,40,40.7,131.15,52.93,5246,2500,2746,3128.8,59.64,
+"2024-08-18","Hopital Ibn Sina","Rabat","Public","Chirurgie","Dr. Jouhari Amine","Assistant",2,4,"Endoscopie","Chirurgie","CNSS",70,1500,13,23.9,3254.9,793.26,42313.7,1500,40813.7,32001.32,75.63,
+"2024-06-26","Clinique Al Farabi","Tanger","Prive","Cardiologie","Dr. El Amrani Jawad","Associe",3,6,"Consultation","Ambulatoire","CNOPS",80,2000,2,16.7,535.09,136.25,1070.18,856.14,214.04,797.68,74.54,"1"
+"2024-07-20","Hopital Moulay Youssef","Fes","Public","Urgences","Dr. Kettani Soufiane","Resident",1,1,"Biologie","Laboratoire","RMA",75,2500,26,71,77.92,90.31,2025.92,1519.44,506.48,-322.14,-15.9,"0"
+"2024-07-14","CHU Rabat","Rabat","Public","Neurologie","Dr. Kabbaj Loubna","PH",4,13,"Consultation","Ambulatoire","Aucune",0,0,8,88.5,591.6,202.43,4732.8,0,4732.8,3113.36,65.78,"1"
+"2024-05-30","Clinique Al Farabi","Tanger","Prive","Dermatologie","Dr. Filali Sanaa","Assistant",2,2,"Biologie","Laboratoire","Aucune",0,0,40,48.5,183.53,53.98,7341.2,0,7341.2,5182,70.59,
+"2024-08-20","Hopital Ibn Sina","Rabat","Public","Cardiologie","Dr. Hajji Rachid","PH",4,16,"Scanner","Imagerie","CNOPS",80,2000,34,70.8,1326.34,1342.03,45095.56,2000,43095.56,-533.46,-1.18,
+"2024-06-18","Centre Hospitalier Fes","Fes","Public","Urgences","Dr. Lahbabi Tariq","Resident",1,1,"Consultation","Ambulatoire","FAR",90,3000,15,13.9,169.11,189.56,2536.65,2282.99,253.66,-306.75,-12.09,"0"
+"2024-05-25","Hopital Ibn Sina","Rabat","Public","Chirurgie","Dr. Jouhari Amine","Assistant",2,4,"Echographie","Imagerie","CNOPS",80,2000,28,26.3,701.23,330.27,19634.44,2000,17634.44,10386.88,52.9,"1"
+"2024-08-07","Hopital Ibn Sina","Rabat","Public","Gynecologie","Dr. Idrissi Nadia","Associe",3,11,"Biologie","Laboratoire","Aucune",0,0,38,69.9,218.1,89.07,8287.8,0,8287.8,4903.14,59.16,"1"
+"2024-07-13","Hopital Ibn Sina","Rabat","Public","Pediatrie","Dr. Doukkali Fatima","Associe",3,9,"Radiographie","Imagerie","CNSS",70,1500,40,36.8,372.01,217.88,14880.4,1500,13380.4,6165.2,41.43,"1"
+"2024-07-22","CHU Rabat","Rabat","Public","Neurologie","Dr. Bensouda Karima","PH",4,14,"Consultation","Ambulatoire","CNOPS",80,2000,15,70,59.7,168.32,895.5,716.4,179.1,-1629.3,-181.94,"0"
+"2024-08-28","Hopital Ibn Sina","Rabat","Public","Chirurgie","Dr. Jouhari Amine","Assistant",2,4,"Echographie","Imagerie","CNOPS",80,2000,26,60,351.2,378.93,9131.2,2000,7131.2,-720.98,-7.9,
+"2024-06-30","Hopital Moulay Youssef","Fes","Public","Pediatrie","Dr. Naciri Khalid","PH",4,12,"Consultation","Ambulatoire","CNOPS",80,2000,16,16.6,340.9,161.17,5454.4,2000,3454.4,2875.68,52.72,
+"2024-05-04","Centre Medical Marrakech","Marrakech","Prive","Chirurgie","Dr. Iraqi Karim","Associe",3,7,"Scanner","Imagerie","CNSS",70,1500,34,58.2,1161.43,733.03,39488.62,1500,37988.62,14565.6,36.89,
+"2024-06-14","CHU Rabat","Rabat","Public","Neurologie","Dr. Bensouda Karima","PH",4,14,"Scanner","Imagerie","RMA",75,2500,2,63.5,2581.2,1219.09,5162.4,2500,2662.4,2724.22,52.77,
+"2024-07-13","Clinique Al Farabi","Tanger","Prive","Cardiologie","Dr. El Amrani Jawad","Associe",3,6,"Scanner","Imagerie","CNSS",70,1500,28,62.9,2295.68,958.13,64279.04,1500,62779.04,37451.4,58.26,
+"2024-07-25","CHU Rabat","Rabat","Public","Pediatrie","Dr. Jamai Wafae","Assistant",2,3,"Echographie","Imagerie","CNSS",70,1500,12,81.2,730.15,417.46,8761.8,1500,7261.8,3752.28,42.83,"1"
+"2024-08-19","Clinique Al Farabi","Tanger","Prive","Cardiologie","Dr. El Amrani Jawad","Associe",3,6,"Electrocardiogramme","Ambulatoire","FAR",90,3000,27,14.7,316.29,88.19,8539.83,3000,5539.83,6158.7,72.12,"1"
+"2024-06-07","CHU Rabat","Rabat","Public","Chirurgie","Dr. Benjelloun Said","PH",4,20,"Radiographie","Imagerie","CNSS",70,1500,11,28.7,93.03,192.95,1023.33,716.33,307,-1099.12,-107.41,
+"2024-08-02","Hopital Moulay Youssef","Fes","Public","Pediatrie","Dr. Jamai Wafae","Assistant",2,3,"Consultation","Ambulatoire","RMA",75,2500,8,19,219.42,167.91,1755.36,1316.52,438.84,412.08,23.48,"1"
+"2024-07-28","CHU Rabat","Rabat","Public","Chirurgie","Dr. Chraibi Omar","PH",4,21,"Consultation","Ambulatoire","RMA",75,2500,21,14.3,342.78,200.45,7198.38,2500,4698.38,2988.93,41.52,"1"
+"2024-06-12","Hopital Ibn Sina","Rabat","Public","Cardiologie","Dr. El Amrani Jawad","Associe",3,6,"Scanner","Imagerie","Wafa Assurance",65,2000,26,63.6,2688.04,1268.84,69889.04,2000,67889.04,36899.2,52.8,
+"2024-08-18","Clinique Al Farabi","Tanger","Prive","Urgences","Dr. Guennoun Adil","Resident",1,1,"Scanner","Imagerie","CNOPS",80,2000,29,17.3,2693.03,1038.97,78097.87,2000,76097.87,47967.74,61.42,
+"2024-07-26","Centre Medical Marrakech","Marrakech","Prive","Dermatologie","Dr. Filali Sanaa","Assistant",2,2,"Consultation","Ambulatoire","Wafa Assurance",65,2000,16,44.4,334.11,121.26,5345.76,2000,3345.76,3405.6,63.71,"1"
+"2024-07-07","CHU Rabat","Rabat","Public","Cardiologie","Dr. Alami Youssef","PH",4,18,"Consultation","Ambulatoire","CNSS",70,1500,3,85.5,479.57,199.69,1438.71,1007.1,431.61,839.64,58.36,"1"
+"2024-07-18","Centre Medical Marrakech","Marrakech","Prive","Chirurgie","Dr. Iraqi Karim","Associe",3,7,"Endoscopie","Chirurgie","CNOPS",80,2000,28,79.3,3205.34,645.86,89749.52,2000,87749.52,71665.44,79.85,
+"2024-07-30","Clinique Al Farabi","Tanger","Prive","Cardiologie","Dr. El Amrani Jawad","Associe",3,6,"Consultation","Ambulatoire","Wafa Assurance",65,2000,1,72.2,532.54,126.98,532.54,346.15,186.39,405.56,76.16,"1"
+"2024-05-01","Centre Medical Marrakech","Marrakech","Prive","Chirurgie","Dr. Iraqi Karim","Associe",3,7,"Echographie","Imagerie","CNOPS",80,2000,6,36.3,588.06,252.91,3528.36,2000,1528.36,2010.9,56.99,"1"
+"2024-07-10","Hopital Moulay Youssef","Fes","Public","Urgences","Dr. Kettani Soufiane","Resident",1,1,"Biologie","Laboratoire","FAR",90,3000,37,29.9,188.36,75.27,6969.32,3000,3969.32,4184.33,60.04,"1"
+"2024-08-04","Centre Hospitalier Fes","Fes","Public","Gynecologie","Dr. Idrissi Nadia","Associe",3,11,"Consultation","Ambulatoire","CNSS",70,1500,33,75.9,206.53,145.47,6815.49,1500,5315.49,2014.98,29.56,
+"2024-07-13","CHU Rabat","Rabat","Public","Urgences","Dr. Ghazi Siham","Assistant",2,3,"Echographie","Imagerie","RMA",75,2500,33,44.7,780.41,390.98,25753.53,2500,23253.53,12851.19,49.9,
+"2024-06-03","Hopital Ibn Sina","Rabat","Public","Chirurgie","Dr. Jouhari Amine","Assistant",2,4,"Radiographie","Imagerie","CNOPS",80,2000,14,21.2,221.4,199.11,3099.6,2000,1099.6,312.06,10.07,
+"2024-05-14","Clinique Atlas","Casablanca","Prive","Gynecologie","Dr. Perreira Leila","Assistant",2,2,"Consultation","Ambulatoire","Aucune",0,0,21,56.3,156.61,152.88,3288.81,0,3288.81,78.33,2.38,"1"
+"2024-07-08","CHU Rabat","Rabat","Public","Urgences","Dr. Ghazi Siham","Assistant",2,3,"Scanner","Imagerie","Aucune",0,0,8,46.3,2540.25,1274,20322,0,20322,10130,49.85,"1"
+"2024-08-13","Centre Hospitalier Fes","Fes","Public","Dermatologie","Dr. Mrani Souad","Associe",3,8,"Biologie","Laboratoire","Wafa Assurance",65,2000,3,36,189.28,96.8,567.84,369.1,198.74,277.44,48.86,"1"
+"2024-08-12","Clinique Al Farabi","Tanger","Prive","Urgences","Dr. Guennoun Adil","Resident",1,1,"Consultation","Ambulatoire","Aucune",0,0,35,24.1,56.23,109.65,1968.05,0,1968.05,-1869.7,-95,"1"
+"2024-08-16","Clinique Al Farabi","Tanger","Prive","Urgences","Dr. Guennoun Adil","Resident",1,1,"Echographie","Imagerie","Wafa Assurance",65,2000,36,36,769.5,292.08,27702,2000,25702,17187.12,62.04,"1"
+"2024-07-10","Centre Hospitalier Fes","Fes","Public","Pediatrie","Dr. Chaoui Nabil","Associe",3,8,"Biologie","Laboratoire","Aucune",0,0,40,51,205.6,96.26,8224,0,8224,4373.6,53.18,
+"2024-05-30","Clinique Al Farabi","Tanger","Prive","Urgences","Dr. Guennoun Adil","Resident",1,1,"Echographie","Imagerie","RMA",75,2500,19,62.3,930.68,250.22,17682.92,2500,15182.92,12928.74,73.11,"1"
+"2024-06-22","Centre Hospitalier Fes","Fes","Public","Chirurgie","Dr. Ouali Brahim","Associe",3,6,"Echographie","Imagerie","FAR",90,3000,25,10.6,740.07,308.35,18501.75,3000,15501.75,10793,58.34,"1"
+"2024-07-04","Centre Medical Marrakech","Marrakech","Prive","Urgences","Dr. Guennoun Adil","Resident",1,1,"Biologie","Laboratoire","Aucune",0,0,30,52.1,245.35,61.26,7360.5,0,7360.5,5522.7,75.03,"1"
+"2024-06-29","Centre Medical Marrakech","Marrakech","Prive","Neurologie","Dr. Hammouchi Rim","PH",4,11,"IRM","Imagerie","Wafa Assurance",65,2000,11,31.3,768.64,1013.61,8455.04,2000,6455.04,-2694.67,-31.87,"1"
+"2024-08-31","Centre Hospitalier Fes","Fes","Public","Radiologie","Dr. Drissi Houda","Assistant",2,4,"Echographie","Imagerie","Aucune",0,0,40,33.5,587.07,334.53,23482.8,0,23482.8,10101.6,43.02,"1"
+"2024-07-20","Hopital Ibn Sina","Rabat","Public","Neurologie","Dr. Kabbaj Loubna","PH",4,13,"Biologie","Laboratoire","CNOPS",80,2000,17,56.6,90.85,97.36,1544.45,1235.56,308.89,-110.67,-7.17,"1"
+"2024-05-01","Polyclinique Sud","Casablanca","Prive","Neurologie","Dr. Bensouda Karima","PH",4,14,"Electrocardiogramme","Ambulatoire","RMA",75,2500,24,61.9,167.82,68.55,4027.68,2500,1527.68,2382.48,59.15,"1"
+"2024-07-21","Centre Medical Marrakech","Marrakech","Prive","Neurologie","Dr. Hammouchi Rim","PH",4,11,"Consultation","Ambulatoire","CNOPS",80,2000,6,62.7,270.27,115.15,1621.62,1297.3,324.32,930.72,57.39,
+"2024-06-16","Hopital Ibn Sina","Rabat","Public","Urgences","Dr. Lahbabi Tariq","Resident",1,1,"Biologie","Laboratoire","CNOPS",80,2000,23,47.7,274.91,93.06,6322.93,2000,4322.93,4182.55,66.15,"1"
+"2024-08-24","Hopital Moulay Youssef","Fes","Public","Pediatrie","Dr. Jamai Wafae","Assistant",2,3,"Radiographie","Imagerie","Wafa Assurance",65,2000,39,47.5,66.65,177.86,2599.35,1689.58,909.77,-4337.19,-166.86,"0"
+"2024-08-07","CHU Rabat","Rabat","Public","Radiologie","Dr. El Fassi Mehdi","Associe",3,7,"Radiographie","Imagerie","FAR",90,3000,34,29.6,148.6,252.88,5052.4,3000,2052.4,-3545.52,-70.17,"1"
+"2024-05-14","Clinique Al Farabi","Tanger","Prive","Radiologie","Dr. Drissi Houda","Assistant",2,4,"Echographie","Imagerie","CNOPS",80,2000,12,10.6,769.94,273.27,9239.28,2000,7239.28,5960.04,64.51,"1"
+"2024-08-08","Clinique Al Farabi","Tanger","Prive","Urgences","Dr. Guennoun Adil","Resident",1,1,"Scanner","Imagerie","FAR",90,3000,3,26.2,2033.58,1013.3,6100.74,3000,3100.74,3060.84,50.17,"1"
+"2024-05-19","Centre Medical Marrakech","Marrakech","Prive","Chirurgie","Dr. Iraqi Karim","Associe",3,7,"Consultation","Ambulatoire","CNOPS",80,2000,28,72,293.84,92.49,8227.52,2000,6227.52,5637.8,68.52,
+"2024-07-01","Centre Medical Marrakech","Marrakech","Prive","Chirurgie","Dr. Iraqi Karim","Associe",3,7,"Radiographie","Imagerie","CNSS",70,1500,12,26.7,666.85,115.2,8002.2,1500,6502.2,6619.8,82.72,"1"
+"2024-08-25","Hopital Ibn Sina","Rabat","Public","Chirurgie","Dr. Jouhari Amine","Assistant",2,4,"Echographie","Imagerie","CNSS",70,1500,16,20.5,673.99,395.2,10783.84,1500,9283.84,4460.64,41.36,"1"
+"2024-05-30","Centre Hospitalier Fes","Fes","Public","Chirurgie","Dr. Benjelloun Said","PH",4,20,"Echographie","Imagerie","Wafa Assurance",65,2000,10,44.2,586.48,394.8,5864.8,2000,3864.8,1916.8,32.68,
+"2024-07-08","CHU Rabat","Rabat","Public","Neurologie","Dr. Bensouda Karima","PH",4,14,"IRM","Imagerie","Aucune",0,0,14,20.8,3226.58,1430.96,45172.12,0,45172.12,25138.68,55.65,
+"2024-06-28","Centre Hospitalier Fes","Fes","Public","Chirurgie","Dr. Jouhari Amine","Assistant",2,4,"Consultation","Ambulatoire","FAR",90,3000,25,22.5,274.89,162.98,6872.25,3000,3872.25,2797.75,40.71,
+"2024-05-19","Centre Medical Marrakech","Marrakech","Prive","Chirurgie","Dr. Ouali Brahim","Associe",3,6,"Consultation","Ambulatoire","Aucune",0,0,11,25.2,552.93,109.19,6082.23,0,6082.23,4881.14,80.25,"1"
+"2024-06-13","CHU Rabat","Rabat","Public","Pediatrie","Dr. Doukkali Fatima","Associe",3,9,"Consultation","Ambulatoire","FAR",90,3000,4,10.2,326.08,145.77,1304.32,1173.89,130.43,721.24,55.3,
+"2024-06-02","Centre Hospitalier Fes","Fes","Public","Pediatrie","Dr. Chaoui Nabil","Associe",3,8,"Echographie","Imagerie","CNSS",70,1500,37,40,627.89,397.79,23231.93,1500,21731.93,8513.7,36.65,"1"
+"2024-05-13","Centre Medical Marrakech","Marrakech","Prive","Chirurgie","Dr. Iraqi Karim","Associe",3,7,"Endoscopie","Chirurgie","Wafa Assurance",65,2000,11,36.9,2700.95,689.36,29710.45,2000,27710.45,22127.49,74.48,
+"2024-07-12","Hopital Moulay Youssef","Fes","Public","Urgences","Dr. Kettani Soufiane","Resident",1,1,"Scanner","Imagerie","Aucune",0,0,1,80.6,1578.35,1143.23,1578.35,0,1578.35,435.12,27.57,"1"
+"2024-06-24","Hopital Ibn Sina","Rabat","Public","Gynecologie","Dr. Idrissi Nadia","Associe",3,11,"Echographie","Imagerie","CNSS",70,1500,35,61.8,821.27,378.12,28744.45,1500,27244.45,15510.25,53.96,"1"
+"2024-05-18","Clinique Al Farabi","Tanger","Prive","Chirurgie","Dr. Chraibi Omar","PH",4,21,"Echographie","Imagerie","RMA",75,2500,8,57.4,1029.75,255.21,8238,2500,5738,6196.32,75.22,"1"
+"2024-07-22","Centre Medical Marrakech","Marrakech","Prive","Urgences","Dr. Tazi Meryem","Resident",1,1,"Echographie","Imagerie","Aucune",0,0,39,70.8,1055.84,265.98,41177.76,0,41177.76,30804.54,74.81,"1"
+"2024-08-31","Centre Hospitalier Fes","Fes","Public","Gynecologie","Dr. Alaoui Zineb","PH",4,17,"Echographie","Imagerie","RMA",75,2500,32,27.5,974.47,387.27,31183.04,2500,28683.04,18790.4,60.26,"1"
+"2024-08-12","Hopital Moulay Youssef","Fes","Public","Urgences","Dr. Kettani Soufiane","Resident",1,1,"Scanner","Imagerie","Aucune",0,0,14,65.5,2739.99,1153.52,38359.86,0,38359.86,22210.58,57.9,"1"
+"2024-06-24","Polyclinique Sud","Casablanca","Prive","Radiologie","Dr. Qadiri Hassan","PH",4,15,"Radiographie","Imagerie","RMA",75,2500,3,26.4,307.51,141.38,922.53,691.9,230.63,498.39,54.02,"1"
+"2024-06-18","Centre Hospitalier Fes","Fes","Public","Cardiologie","Dr. Rhazi Imane","Associe",3,5,"Biologie","Laboratoire","Aucune",0,0,2,71.8,300.82,98.54,601.64,0,601.64,404.56,67.24,"1"
+"2024-08-31","Clinique Atlas","Casablanca","Prive","Dermatologie","Dr. Mrani Souad","Associe",3,8,"Biologie","Laboratoire","RMA",75,2500,23,24.2,333.85,57.03,7678.55,2500,5178.55,6366.86,82.92,"1"
+"2024-08-31","Centre Hospitalier Fes","Fes","Public","Pediatrie","Dr. Chaoui Nabil","Associe",3,8,"Radiographie","Imagerie","Wafa Assurance",65,2000,40,33,743.05,197.83,29722,2000,27722,21808.8,73.38,
+"2024-05-03","Clinique Atlas","Casablanca","Prive","Chirurgie","Dr. Ouali Brahim","Associe",3,6,"Scanner","Imagerie","CNSS",70,1500,20,36.4,2057.02,906.93,41140.4,1500,39640.4,23001.8,55.91,"1"
+"2024-06-07","Centre Hospitalier Fes","Fes","Public","Radiologie","Dr. Drissi Houda","Assistant",2,4,"Radiographie","Imagerie","Aucune",0,0,30,37.8,482.02,177.41,14460.6,0,14460.6,9138.3,63.19,
+"2024-05-16","Polyclinique Sud","Casablanca","Prive","Radiologie","Dr. Qadiri Hassan","PH",4,15,"Scanner","Imagerie","CNOPS",80,2000,5,27.5,3268.88,938.76,16344.4,2000,14344.4,11650.6,71.28,"1"
+"2024-05-21","Centre Medical Marrakech","Marrakech","Prive","Neurologie","Dr. Hammouchi Rim","PH",4,11,"Scanner","Imagerie","Aucune",0,0,2,50.1,2771.55,993.03,5543.1,0,5543.1,3557.04,64.17,"1"
+"2024-06-02","Hopital Ibn Sina","Rabat","Public","Neurologie","Dr. Saidi Yassine","Assistant",2,3,"Biologie","Laboratoire","RMA",75,2500,20,18,302.8,94.58,6056,2500,3556,4164.4,68.76,
+"2024-06-08","Centre Medical Marrakech","Marrakech","Prive","Chirurgie","Dr. Iraqi Karim","Associe",3,7,"Echographie","Imagerie","CNSS",70,1500,16,20.6,735.47,243.47,11767.52,1500,10267.52,7872,66.9,
+"2024-05-27","Hopital Ibn Sina","Rabat","Public","Neurologie","Dr. Kabbaj Loubna","PH",4,13,"Scanner","Imagerie","Wafa Assurance",65,2000,17,56.2,2841.92,1392.58,48312.64,2000,46312.64,24638.78,51,"1"
+"2024-05-14","Hopital Ibn Sina","Rabat","Public","Chirurgie","Dr. Jouhari Amine","Assistant",2,4,"Echographie","Imagerie","CNOPS",80,2000,32,86.6,115.26,342.91,3688.32,2000,1688.32,-7284.8,-197.51,
+"2024-08-19","Hopital Moulay Youssef","Fes","Public","Pediatrie","Dr. Jamai Wafae","Assistant",2,3,"Consultation","Ambulatoire","CNSS",70,1500,27,89.4,293.56,127.79,7926.12,1500,6426.12,4475.79,56.47,"1"
+"2024-06-02","Centre Hospitalier Fes","Fes","Public","Chirurgie","Dr. Ouali Brahim","Associe",3,6,"Consultation","Ambulatoire","Wafa Assurance",65,2000,5,17.5,302.29,141.07,1511.45,982.44,529.01,806.1,53.33,"1"
+"2024-05-15","Clinique Atlas","Casablanca","Prive","Chirurgie","Dr. Ouali Brahim","Associe",3,6,"Endoscopie","Chirurgie","RMA",75,2500,29,30.2,908.84,724.44,26356.36,2500,23856.36,5347.6,20.29,
+"2024-05-03","Hopital Ibn Sina","Rabat","Public","Pediatrie","Dr. Chaoui Nabil","Associe",3,8,"Echographie","Imagerie","RMA",75,2500,3,39.1,868.1,337.77,2604.3,1953.22,651.08,1590.99,61.09,"0"
+"2024-07-20","Clinique Atlas","Casablanca","Prive","Dermatologie","Dr. Mrani Souad","Associe",3,8,"Biologie","Laboratoire","Wafa Assurance",65,2000,4,88.6,338.08,80.46,1352.32,879.01,473.31,1030.48,76.2,"1"
+"2024-06-04","Centre Hospitalier Fes","Fes","Public","Chirurgie","Dr. Benjelloun Said","PH",4,20,"Consultation","Ambulatoire","Wafa Assurance",65,2000,24,67.8,187.78,184.16,4506.72,2000,2506.72,86.88,1.93,"1"
+"2024-06-17","Hopital Ibn Sina","Rabat","Public","Chirurgie","Dr. Jouhari Amine","Assistant",2,4,"Scanner","Imagerie","Wafa Assurance",65,2000,36,78.5,4026.91,1307.33,144968.76,2000,142968.76,97904.88,67.54,
+"2024-07-19","Hopital Ibn Sina","Rabat","Public","Neurologie","Dr. Kabbaj Loubna","PH",4,13,"Biologie","Laboratoire","Wafa Assurance",65,2000,12,15.8,93.93,86.62,1127.16,732.65,394.51,87.72,7.78,"1"
+"2024-05-29","Clinique Al Farabi","Tanger","Prive","Dermatologie","Dr. Filali Sanaa","Assistant",2,2,"Biologie","Laboratoire","Wafa Assurance",65,2000,19,39.4,292,62.63,5548,2000,3548,4358.03,78.55,"1"
+"2024-08-29","Centre Medical Marrakech","Marrakech","Prive","Chirurgie","Dr. Iraqi Karim","Associe",3,7,"Scanner","Imagerie","CNOPS",80,2000,7,27.3,2267.56,794.7,15872.92,2000,13872.92,10310.02,64.95,"1"
+"2024-08-17","Hopital Ibn Sina","Rabat","Public","Pediatrie","Dr. Chaoui Nabil","Associe",3,8,"Radiographie","Imagerie","Wafa Assurance",65,2000,10,78.6,445.15,195.74,4451.5,2000,2451.5,2494.1,56.03,"1"
+"2024-05-09","Centre Medical Marrakech","Marrakech","Prive","Chirurgie","Dr. Iraqi Karim","Associe",3,7,"Radiographie","Imagerie","FAR",90,3000,4,86.2,515.64,168.28,2062.56,1856.3,206.26,1389.44,67.36,"1"
+"2024-05-09","Centre Medical Marrakech","Marrakech","Prive","Chirurgie","Dr. Iraqi Karim","Associe",3,7,"Radiographie","Imagerie","Aucune",0,0,39,56.2,463.58,142.81,18079.62,0,18079.62,12510.03,69.19,"1"
+"2024-06-19","Polyclinique Sud","Casablanca","Prive","Cardiologie","Dr. Rhazi Imane","Associe",3,5,"Consultation","Ambulatoire","CNOPS",80,2000,34,33.4,343.59,120.65,11682.06,2000,9682.06,7579.96,64.89,"0"
+"2024-08-28","Hopital Ibn Sina","Rabat","Public","Urgences","Dr. Lahbabi Tariq","Resident",1,1,"Echographie","Imagerie","FAR",90,3000,31,10.5,685.22,384.79,21241.82,3000,18241.82,9313.33,43.84,"1"
+"2024-08-20","CHU Rabat","Rabat","Public","Neurologie","Dr. Bensouda Karima","PH",4,14,"IRM","Imagerie","RMA",75,2500,24,70.4,3298.96,1852.94,79175.04,2500,76675.04,34704.48,43.83,"1"
+"2024-07-15","Polyclinique Sud","Casablanca","Prive","Gynecologie","Dr. Perreira Leila","Assistant",2,2,"Biologie","Laboratoire","FAR",90,3000,15,61,172.34,68.52,2585.1,2326.59,258.51,1557.3,60.24,
+"2024-05-16","CHU Rabat","Rabat","Public","Pediatrie","Dr. Doukkali Fatima","Associe",3,9,"Biologie","Laboratoire","CNOPS",80,2000,24,19.5,232.44,82.62,5578.56,2000,3578.56,3595.68,64.46,
+"2024-08-24","Centre Medical Marrakech","Marrakech","Prive","Chirurgie","Dr. Iraqi Karim","Associe",3,7,"Echographie","Imagerie","Aucune",0,0,15,43.8,744.08,280.39,11161.2,0,11161.2,6955.35,62.32,
+"2024-07-31","Clinique Al Farabi","Tanger","Prive","Urgences","Dr. Guennoun Adil","Resident",1,1,"Consultation","Ambulatoire","Aucune",0,0,30,15.8,550.17,114.51,16505.1,0,16505.1,13069.8,79.19,"1"
+"2024-06-05","CHU Rabat","Rabat","Public","Neurologie","Dr. Bensouda Karima","PH",4,14,"Consultation","Ambulatoire","RMA",75,2500,34,33.1,565.07,193.09,19212.38,2500,16712.38,12647.32,65.83,
+"2024-07-24","CHU Rabat","Rabat","Public","Radiologie","Dr. El Fassi Mehdi","Associe",3,7,"Radiographie","Imagerie","Wafa Assurance",65,2000,15,63,743.55,258.42,11153.25,2000,9153.25,7276.95,65.25,"1"
+"2024-07-08","Hopital Ibn Sina","Rabat","Public","Chirurgie","Dr. Jouhari Amine","Assistant",2,4,"Consultation","Ambulatoire","CNOPS",80,2000,5,87.6,332.88,165.89,1664.4,1331.52,332.88,834.95,50.17,"1"
+"2024-05-13","Centre Hospitalier Fes","Fes","Public","Radiologie","Dr. Drissi Houda","Assistant",2,4,"IRM","Imagerie","Aucune",0,0,32,58.5,2051.9,1568.1,65660.8,0,65660.8,15481.6,23.58,"1"
+"2024-07-18","Clinique Al Farabi","Tanger","Prive","Cardiologie","Dr. El Amrani Jawad","Associe",3,6,"Consultation","Ambulatoire","Wafa Assurance",65,2000,34,61.1,278.51,102.52,9469.34,2000,7469.34,5983.66,63.19,
+"2024-08-18","Polyclinique Sud","Casablanca","Prive","Pediatrie","Dr. Jamai Wafae","Assistant",2,3,"Biologie","Laboratoire","FAR",90,3000,38,16,326.33,70.19,12400.54,3000,9400.54,9733.32,78.49,
+"2024-08-05","Hopital Ibn Sina","Rabat","Public","Gynecologie","Dr. Idrissi Nadia","Associe",3,11,"Biologie","Laboratoire","CNOPS",80,2000,13,76.9,220.78,89.3,2870.14,2000,870.14,1709.24,59.55,"1"
+"2024-07-16","Polyclinique Sud","Casablanca","Prive","Cardiologie","Dr. Rhazi Imane","Associe",3,5,"Scanner","Imagerie","CNSS",70,1500,27,59.8,2472.67,1102.51,66762.09,1500,65262.09,36994.32,55.41,
+"2024-05-12","Hopital Ibn Sina","Rabat","Public","Cardiologie","Dr. El Amrani Jawad","Associe",3,6,"Echographie","Imagerie","RMA",75,2500,36,71.7,1172.19,377.75,42198.84,2500,39698.84,28599.84,67.77,
+"2024-08-28","CHU Rabat","Rabat","Public","Chirurgie","Dr. Chraibi Omar","PH",4,21,"Scanner","Imagerie","RMA",75,2500,8,24.4,2818.71,1322.05,22549.68,2500,20049.68,11973.28,53.1,"1"
+"2024-06-18","CHU Rabat","Rabat","Public","Dermatologie","Dr. Mrani Souad","Associe",3,8,"Biologie","Laboratoire","FAR",90,3000,19,70.2,170.29,102.12,3235.51,2911.96,323.55,1295.23,40.03,
+"2024-06-21","Polyclinique Sud","Casablanca","Prive","Neurologie","Dr. Saidi Yassine","Assistant",2,3,"Electrocardiogramme","Ambulatoire","Aucune",0,0,3,19.4,71.21,87.8,213.63,0,213.63,-49.77,-23.3,"1"
+"2024-07-06","Hopital Moulay Youssef","Fes","Public","Urgences","Dr. Kettani Soufiane","Resident",1,1,"Consultation","Ambulatoire","RMA",75,2500,30,69.3,334.1,183.16,10023,2500,7523,4528.2,45.18,"1"
+"2024-05-22","Clinique Al Farabi","Tanger","Prive","Cardiologie","Dr. El Amrani Jawad","Associe",3,6,"Electrocardiogramme","Ambulatoire","CNSS",70,1500,3,78.7,165.28,77.54,495.84,347.09,148.75,263.22,53.09,"1"
+"2024-07-24","Clinique Al Farabi","Tanger","Prive","Dermatologie","Dr. Filali Sanaa","Assistant",2,2,"Biologie","Laboratoire","FAR",90,3000,35,33.7,175.71,58.65,6149.85,3000,3149.85,4097.1,66.62,"1"
+"2024-06-29","Polyclinique Sud","Casablanca","Prive","Urgences","Dr. Guennoun Adil","Resident",1,1,"Consultation","Ambulatoire","Wafa Assurance",65,2000,30,84.2,176.6,139.08,5298,2000,3298,1125.6,21.25,"1"
+"2024-08-11","Hopital Moulay Youssef","Fes","Public","Pediatrie","Dr. Jamai Wafae","Assistant",2,3,"Radiographie","Imagerie","FAR",90,3000,12,73,472.99,209.26,5675.88,3000,2675.88,3164.76,55.76,"1"
+"2024-07-04","Centre Hospitalier Fes","Fes","Public","Chirurgie","Dr. Benjelloun Said","PH",4,20,"Echographie","Imagerie","FAR",90,3000,34,30.6,1126.05,313.11,38285.7,3000,35285.7,27639.96,72.19,
+"2024-07-01","Hopital Moulay Youssef","Fes","Public","Pediatrie","Dr. Jamai Wafae","Assistant",2,3,"Biologie","Laboratoire","FAR",90,3000,3,19.3,338.76,72.46,1016.28,914.65,101.63,798.9,78.61,"1"
+"2024-08-17","Clinique Al Farabi","Tanger","Prive","Urgences","Dr. Guennoun Adil","Resident",1,1,"Biologie","Laboratoire","FAR",90,3000,7,32.7,192.65,65.28,1348.55,1213.69,134.86,891.59,66.11,"1"
+"2024-06-17","Polyclinique Sud","Casablanca","Prive","Radiologie","Dr. Qadiri Hassan","PH",4,15,"Echographie","Imagerie","FAR",90,3000,26,59.5,577.17,219.05,15006.42,3000,12006.42,9311.12,62.05,
+"2024-07-21","Hopital Moulay Youssef","Fes","Public","Urgences","Dr. Lahbabi Tariq","Resident",1,1,"Radiographie","Imagerie","CNSS",70,1500,34,20.9,303.54,227.83,10320.36,1500,8820.36,2574.14,24.94,"1"
+"2024-07-02","Hopital Ibn Sina","Rabat","Public","Gynecologie","Dr. Idrissi Nadia","Associe",3,11,"Echographie","Imagerie","FAR",90,3000,20,78,575.75,352.64,11515,3000,8515,4462.2,38.75,
+"2024-07-11","CHU Rabat","Rabat","Public","Chirurgie","Dr. Iraqi Karim","Associe",3,7,"Consultation","Ambulatoire","RMA",75,2500,40,70.9,590.8,204.5,23632,2500,21132,15452,65.39,
+"2024-08-10","Hopital Ibn Sina","Rabat","Public","Urgences","Dr. Guennoun Adil","Resident",1,1,"Electrocardiogramme","Ambulatoire","CNSS",70,1500,1,80.6,258.23,94.06,258.23,180.76,77.47,164.17,63.58,"1"
+"2024-08-27","Centre Medical Marrakech","Marrakech","Prive","Chirurgie","Dr. Chraibi Omar","PH",4,21,"Consultation","Ambulatoire","Aucune",0,0,39,37.6,435.07,120.61,16967.73,0,16967.73,12263.94,72.28,
+"2024-08-11","Clinique Al Farabi","Tanger","Prive","Urgences","Dr. Guennoun Adil","Resident",1,1,"Electrocardiogramme","Ambulatoire","FAR",90,3000,8,73.9,337.73,71.79,2701.84,2431.66,270.18,2127.52,78.74,"1"
+"2024-08-12","Clinique Atlas","Casablanca","Prive","Pediatrie","Dr. Naciri Khalid","PH",4,12,"Biologie","Laboratoire","Wafa Assurance",65,2000,7,27.9,205.77,74.22,1440.39,936.25,504.14,920.85,63.93,"1"
+"2024-06-08","Centre Hospitalier Fes","Fes","Public","Pediatrie","Dr. Naciri Khalid","PH",4,12,"Echographie","Imagerie","Aucune",0,0,2,72.5,339.7,409.02,679.4,0,679.4,-138.64,-20.41,"1"
+"2024-05-13","Hopital Moulay Youssef","Fes","Public","Chirurgie","Dr. Ouali Brahim","Associe",3,6,"Radiographie","Imagerie","CNOPS",80,2000,37,50.5,153.52,214.02,5680.24,2000,3680.24,-2238.5,-39.41,"0"
+"2024-06-06","Clinique Al Farabi","Tanger","Prive","Urgences","Dr. Guennoun Adil","Resident",1,1,"Scanner","Imagerie","RMA",75,2500,23,84.8,1479.95,726.78,34038.85,2500,31538.85,17322.91,50.89,"1"
+"2024-06-04","Centre Medical Marrakech","Marrakech","Prive","Neurologie","Dr. Kabbaj Loubna","PH",4,13,"Scanner","Imagerie","Wafa Assurance",65,2000,27,30.4,1665.05,728.89,44956.35,2000,42956.35,25276.32,56.22,"1"
+"2024-05-14","Centre Medical Marrakech","Marrakech","Prive","Chirurgie","Dr. Iraqi Karim","Associe",3,7,"Echographie","Imagerie","CNSS",70,1500,24,77.4,866.9,245.23,20805.6,1500,19305.6,14920.08,71.71,"1"
+"2024-05-20","Centre Hospitalier Fes","Fes","Public","Pediatrie","Dr. Doukkali Fatima","Associe",3,9,"Radiographie","Imagerie","CNSS",70,1500,35,47.2,440.07,239.78,15402.45,1500,13902.45,7010.15,45.51,
+"2024-08-07","Polyclinique Sud","Casablanca","Prive","Pediatrie","Dr. Naciri Khalid","PH",4,12,"Consultation","Ambulatoire","CNOPS",80,2000,8,61.6,291.8,123.1,2334.4,1867.52,466.88,1349.6,57.81,"1"
+"2024-06-18","Polyclinique Sud","Casablanca","Prive","Gynecologie","Dr. Idrissi Nadia","Associe",3,11,"Consultation","Ambulatoire","CNSS",70,1500,16,53.1,342.83,144.45,5485.28,1500,3985.28,3174.08,57.87,"1"
+"2024-06-26","Clinique Atlas","Casablanca","Prive","Gynecologie","Dr. Perreira Leila","Assistant",2,2,"Echographie","Imagerie","FAR",90,3000,12,75.9,758.46,242.18,9101.52,3000,6101.52,6195.36,68.07,"1"
+"2024-05-27","CHU Rabat","Rabat","Public","Chirurgie","Dr. Chraibi Omar","PH",4,21,"Endoscopie","Chirurgie","FAR",90,3000,26,72.7,1168.71,1091.07,30386.46,3000,27386.46,2018.64,6.64,
+"2024-07-15","Hopital Ibn Sina","Rabat","Public","Urgences","Dr. Kettani Soufiane","Resident",1,1,"Radiographie","Imagerie","Wafa Assurance",65,2000,26,18.7,508.9,181.55,13231.4,2000,11231.4,8511.1,64.33,"0"
+"2024-06-29","Polyclinique Sud","Casablanca","Prive","Neurologie","Dr. Saidi Yassine","Assistant",2,3,"Biologie","Laboratoire","CNOPS",80,2000,32,75.4,130.9,68.49,4188.8,2000,2188.8,1997.12,47.68,
+"2024-05-21","CHU Rabat","Rabat","Public","Urgences","Dr. Ghazi Siham","Assistant",2,3,"Scanner","Imagerie","CNSS",70,1500,3,32.8,2454.14,1451.91,7362.42,1500,5862.42,3006.69,40.84,"1"
+"2024-08-18","Clinique Atlas","Casablanca","Prive","Pediatrie","Dr. Naciri Khalid","PH",4,12,"Echographie","Imagerie","Wafa Assurance",65,2000,37,78.5,708.59,260.65,26217.83,2000,24217.83,16573.78,63.22,"1"
+"2024-08-25","Polyclinique Sud","Casablanca","Prive","Cardiologie","Dr. Rhazi Imane","Associe",3,5,"Scanner","Imagerie","Aucune",0,0,12,46.4,2163.39,769.83,25960.68,0,25960.68,16722.72,64.42,"1"
+"2024-07-21","Hopital Ibn Sina","Rabat","Public","Neurologie","Dr. Kabbaj Loubna","PH",4,13,"Consultation","Ambulatoire","RMA",75,2500,1,29.6,370.51,165.29,370.51,277.88,92.63,205.22,55.39,"1"
+"2024-05-07","Centre Medical Marrakech","Marrakech","Prive","Chirurgie","Dr. Iraqi Karim","Associe",3,7,"Endoscopie","Chirurgie","RMA",75,2500,36,48.2,428.73,742.42,15434.28,2500,12934.28,-11292.84,-73.17,"1"
+"2024-08-31","Centre Medical Marrakech","Marrakech","Prive","Chirurgie","Dr. Iraqi Karim","Associe",3,7,"Echographie","Imagerie","RMA",75,2500,40,46.2,773.31,208.06,30932.4,2500,28432.4,22610,73.09,
+"2024-07-17","Clinique Atlas","Casablanca","Prive","Gynecologie","Dr. Perreira Leila","Assistant",2,2,"Echographie","Imagerie","Aucune",0,0,3,65.6,640.38,243.89,1921.14,0,1921.14,1189.47,61.91,"0"
+"2024-07-26","Centre Medical Marrakech","Marrakech","Prive","Neurologie","Dr. Bensouda Karima","PH",4,14,"Scanner","Imagerie","RMA",75,2500,32,84.8,2664.66,797.85,85269.12,2500,82769.12,59737.92,70.06,"1"
+"2024-05-03","CHU Rabat","Rabat","Public","Neurologie","Dr. Bensouda Karima","PH",4,14,"IRM","Imagerie","Wafa Assurance",65,2000,18,57.5,5255.41,1611.06,94597.38,2000,92597.38,65598.3,69.34,"1"
+"2024-07-28","Clinique Atlas","Casablanca","Prive","Chirurgie","Dr. Jouhari Amine","Assistant",2,4,"Scanner","Imagerie","CNSS",70,1500,12,44.9,2699.31,1043.09,32391.72,1500,30891.72,19874.64,61.36,"1"
+"2024-08-07","Hopital Moulay Youssef","Fes","Public","Pediatrie","Dr. Jamai Wafae","Assistant",2,3,"Consultation","Ambulatoire","CNSS",70,1500,16,31.5,224.97,147.52,3599.52,1500,2099.52,1239.2,34.43,
+"2024-08-31","Centre Medical Marrakech","Marrakech","Prive","Neurologie","Dr. Hammouchi Rim","PH",4,11,"Scanner","Imagerie","FAR",90,3000,31,24.2,1602.59,922.56,49680.29,3000,46680.29,21080.93,42.43,
+"2024-08-17","Hopital Moulay Youssef","Fes","Public","Radiologie","Dr. El Fassi Mehdi","Associe",3,7,"Scanner","Imagerie","Wafa Assurance",65,2000,3,73.2,2487.59,1178.51,7462.77,2000,5462.77,3927.24,52.62,"1"
+"2024-05-11","Hopital Ibn Sina","Rabat","Public","Urgences","Dr. Ghazi Siham","Assistant",2,3,"Biologie","Laboratoire","Aucune",0,0,13,48.3,199.59,87.81,2594.67,0,2594.67,1453.14,56,"1"
+"2024-05-17","Hopital Ibn Sina","Rabat","Public","Neurologie","Dr. Saidi Yassine","Assistant",2,3,"IRM","Imagerie","CNSS",70,1500,30,82.4,4069.15,1762.43,122074.5,1500,120574.5,69201.6,56.69,"0"
+"2024-06-21","Centre Hospitalier Fes","Fes","Public","Radiologie","Dr. Drissi Houda","Assistant",2,4,"Scanner","Imagerie","Wafa Assurance",65,2000,6,74.4,939.55,1330.07,5637.3,2000,3637.3,-2343.12,-41.56,"1"
+"2024-07-11","Centre Medical Marrakech","Marrakech","Prive","Neurologie","Dr. Hammouchi Rim","PH",4,11,"IRM","Imagerie","Wafa Assurance",65,2000,10,71.3,824.82,1010.18,8248.2,2000,6248.2,-1853.6,-22.47,
+"2024-07-31","Polyclinique Sud","Casablanca","Prive","Chirurgie","Dr. Iraqi Karim","Associe",3,7,"Radiographie","Imagerie","Wafa Assurance",65,2000,2,37.1,281.78,146.61,563.56,366.31,197.25,270.34,47.97,"1"
+"2024-06-13","CHU Rabat","Rabat","Public","Chirurgie","Dr. Chraibi Omar","PH",4,21,"Echographie","Imagerie","FAR",90,3000,8,79.5,575.28,388.21,4602.24,3000,1602.24,1496.56,32.52,"1"
+"2024-07-31","Clinique Atlas","Casablanca","Prive","Dermatologie","Dr. Mrani Souad","Associe",3,8,"Biologie","Laboratoire","CNOPS",80,2000,29,23.9,356.52,56.91,10339.08,2000,8339.08,8688.69,84.04,
+"2024-05-26","Centre Hospitalier Fes","Fes","Public","Dermatologie","Dr. Mrani Souad","Associe",3,8,"Consultation","Ambulatoire","Wafa Assurance",65,2000,17,68,316.55,149.97,5381.35,2000,3381.35,2831.86,52.62,"0"
+"2024-08-11","Clinique Atlas","Casablanca","Prive","Chirurgie","Dr. Ouali Brahim","Associe",3,6,"Endoscopie","Chirurgie","Wafa Assurance",65,2000,35,86.8,2619.97,944.21,91698.95,2000,89698.95,58651.6,63.96,
+"2024-06-30","Clinique Atlas","Casablanca","Prive","Dermatologie","Dr. Mrani Souad","Associe",3,8,"Biologie","Laboratoire","CNSS",70,1500,17,76.8,350.95,78.94,5966.15,1500,4466.15,4624.17,77.51,"0"
+"2024-05-25","Clinique Al Farabi","Tanger","Prive","Urgences","Dr. Guennoun Adil","Resident",1,1,"Electrocardiogramme","Ambulatoire","Wafa Assurance",65,2000,38,59,278.09,91.64,10567.42,2000,8567.42,7085.1,67.05,"1"
+"2024-08-28","Centre Medical Marrakech","Marrakech","Prive","Chirurgie","Dr. Iraqi Karim","Associe",3,7,"Consultation","Ambulatoire","Wafa Assurance",65,2000,14,79.8,311.63,129.46,4362.82,2000,2362.82,2550.38,58.46,"0"
+"2024-05-01","Clinique Al Farabi","Tanger","Prive","Dermatologie","Dr. Filali Sanaa","Assistant",2,2,"Consultation","Ambulatoire","CNOPS",80,2000,18,74.5,370.24,123.79,6664.32,2000,4664.32,4436.1,66.56,
+"2024-07-29","Polyclinique Sud","Casablanca","Prive","Cardiologie","Dr. Rhazi Imane","Associe",3,5,"Electrocardiogramme","Ambulatoire","Wafa Assurance",65,2000,16,81.9,285.24,79.58,4563.84,2000,2563.84,3290.56,72.1,"1"
+"2024-08-30","Hopital Moulay Youssef","Fes","Public","Pediatrie","Dr. Jamai Wafae","Assistant",2,3,"Biologie","Laboratoire","CNSS",70,1500,8,26.6,207.6,85.7,1660.8,1162.56,498.24,975.2,58.72,"1"
+"2024-08-31","Hopital Moulay Youssef","Fes","Public","Cardiologie","Dr. El Amrani Jawad","Associe",3,6,"Echographie","Imagerie","CNOPS",80,2000,2,36.1,1055.27,386.45,2110.54,1688.43,422.11,1337.64,63.38,"1"
+"2024-05-26","Centre Hospitalier Fes","Fes","Public","Gynecologie","Dr. Alaoui Zineb","PH",4,17,"Consultation","Ambulatoire","CNSS",70,1500,1,86.3,573.38,192.98,573.38,401.37,172.01,380.4,66.34,"1"
+"2024-05-02","Hopital Ibn Sina","Rabat","Public","Cardiologie","Dr. Hajji Rachid","PH",4,16,"Consultation","Ambulatoire","CNSS",70,1500,10,89.3,188.57,188.55,1885.7,1319.99,565.71,0.2,0.01,"0"
+"2024-06-06","Clinique Atlas","Casablanca","Prive","Dermatologie","Dr. Mrani Souad","Associe",3,8,"Consultation","Ambulatoire","FAR",90,3000,36,43.6,458.75,148.61,16515,3000,13515,11165.04,67.61,
+"2024-05-17","Centre Hospitalier Fes","Fes","Public","Urgences","Dr. Ghazi Siham","Assistant",2,3,"Consultation","Ambulatoire","Wafa Assurance",65,2000,18,14.8,420.65,183.78,7571.7,2000,5571.7,4263.66,56.31,
+"2024-06-19","Hopital Ibn Sina","Rabat","Public","Cardiologie","Dr. Hajji Rachid","PH",4,16,"Scanner","Imagerie","RMA",75,2500,33,29.1,1567.39,1073.76,51723.87,2500,49223.87,16289.79,31.49,
+"2024-05-10","Hopital Ibn Sina","Rabat","Public","Neurologie","Dr. Kabbaj Loubna","PH",4,13,"Electrocardiogramme","Ambulatoire","CNOPS",80,2000,21,76.8,431.53,98.01,9062.13,2000,7062.13,7003.92,77.29,
+"2024-06-09","Clinique Al Farabi","Tanger","Prive","Urgences","Dr. Ghazi Siham","Assistant",2,3,"Scanner","Imagerie","RMA",75,2500,28,23.8,2479.22,1052.89,69418.16,2500,66918.16,39937.24,57.53,"1"
+"2024-06-28","Clinique Atlas","Casablanca","Prive","Chirurgie","Dr. Jouhari Amine","Assistant",2,4,"Scanner","Imagerie","FAR",90,3000,4,63.9,3066.75,1083.1,12267,3000,9267,7934.6,64.68,"1"
+"2024-06-13","CHU Rabat","Rabat","Public","Urgences","Dr. Ghazi Siham","Assistant",2,3,"Radiographie","Imagerie","CNOPS",80,2000,31,49.9,700.26,224.49,21708.06,2000,19708.06,14748.87,67.94,
+"2024-07-08","Clinique Atlas","Casablanca","Prive","Urgences","Dr. Lahbabi Tariq","Resident",1,1,"Consultation","Ambulatoire","FAR",90,3000,7,44.5,185.6,139.14,1299.2,1169.28,129.92,325.22,25.03,"1"
+"2024-06-28","Clinique Atlas","Casablanca","Prive","Dermatologie","Dr. Mrani Souad","Associe",3,8,"Biologie","Laboratoire","Aucune",0,0,21,46.9,302.89,75.58,6360.69,0,6360.69,4773.51,75.05,"1"
+"2024-07-30","Clinique Atlas","Casablanca","Prive","Pediatrie","Dr. Naciri Khalid","PH",4,12,"Consultation","Ambulatoire","CNOPS",80,2000,12,18.2,577.8,143.3,6933.6,2000,4933.6,5214,75.2,"1"
+"2024-06-25","Hopital Moulay Youssef","Fes","Public","Pediatrie","Dr. Jamai Wafae","Assistant",2,3,"Biologie","Laboratoire","CNSS",70,1500,40,38.4,223.63,80.5,8945.2,1500,7445.2,5725.2,64,"1"
+"2024-07-07","Centre Hospitalier Fes","Fes","Public","Radiologie","Dr. Drissi Houda","Assistant",2,4,"Echographie","Imagerie","Aucune",0,0,27,25.6,546.33,305.68,14750.91,0,14750.91,6497.55,44.05,
+"2024-05-10","Clinique Atlas","Casablanca","Prive","Gynecologie","Dr. Perreira Leila","Assistant",2,2,"Consultation","Ambulatoire","RMA",75,2500,34,39.1,371.97,164.01,12646.98,2500,10146.98,7070.64,55.91,
+"2024-06-04","Hopital Ibn Sina","Rabat","Public","Urgences","Dr. Lahbabi Tariq","Resident",1,1,"Echographie","Imagerie","FAR",90,3000,24,17.7,872.71,304.14,20945.04,3000,17945.04,13645.68,65.15,
+"2024-05-30","Centre Hospitalier Fes","Fes","Public","Pediatrie","Dr. Chaoui Nabil","Associe",3,8,"Consultation","Ambulatoire","CNSS",70,1500,36,33,339.62,172.31,12226.32,1500,10726.32,6023.16,49.26,
+"2024-05-05","CHU Rabat","Rabat","Public","Chirurgie","Dr. Benjelloun Said","PH",4,20,"Scanner","Imagerie","Wafa Assurance",65,2000,1,18.4,4092.32,1259,4092.32,2000,2092.32,2833.32,69.24,"1"
+"2024-07-19","Clinique Al Farabi","Tanger","Prive","Cardiologie","Dr. El Amrani Jawad","Associe",3,6,"Consultation","Ambulatoire","CNSS",70,1500,2,58.5,183.35,128.41,366.7,256.69,110.01,109.88,29.96,"1"
+"2024-06-27","CHU Rabat","Rabat","Public","Pediatrie","Dr. Chaoui Nabil","Associe",3,8,"Radiographie","Imagerie","CNOPS",80,2000,37,10.2,226.18,259.09,8368.66,2000,6368.66,-1217.67,-14.55,"1"
+"2024-05-04","Polyclinique Sud","Casablanca","Prive","Chirurgie","Dr. Iraqi Karim","Associe",3,7,"Scanner","Imagerie","CNSS",70,1500,10,12.9,2165.28,931.06,21652.8,1500,20152.8,12342.2,57,"1"
+"2024-08-12","CHU Rabat","Rabat","Public","Chirurgie","Dr. Chraibi Omar","PH",4,21,"Echographie","Imagerie","FAR",90,3000,38,25.5,351.61,315.53,13361.18,3000,10361.18,1371.04,10.26,
+"2024-05-30","Clinique Al Farabi","Tanger","Prive","Gynecologie","Dr. Perreira Leila","Assistant",2,2,"Consultation","Ambulatoire","CNSS",70,1500,7,33.6,276.16,140.12,1933.12,1353.18,579.94,952.28,49.26,"1"
